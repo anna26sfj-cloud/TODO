@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📚 Book Tracker</h1>
+
+      <!-- FORM -->
+
+      <div class="form">
+        <input type="text" id="title" placeholder="Book title" />
+
+        <input type="text" id="genre" placeholder="Type" />
+
+        <input type="number" id="pages" placeholder="Pages" />
+
+        <button id="addBtn">Add Book</button>
+      </div>
+
+      <!-- BUTTONS -->
+
+      <div class="buttons">
+        <button id="showFavorites">Show Favorites</button>
+
+        <button id="sortBooks">Sort A-Z</button>
+
+        <button id="deleteAll">Delete All</button>
+      </div>
+
+      <!-- STATS -->
+
+      <h3 id="totalPages">Total pages: 0</h3>
+
+      <!-- BOOK LIST -->
+
+      <div id="bookList"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
